@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slide">
+        <h1 class="dev-title">Desenvolvimento/Tecnologias usadas no site</h1>
+        <ul class="design-points">
+            <li>
+                <h3>HTML</h3>
+                <p>Utilizamos o HTML para estruturar todo o conteúdo do site, como os títulos, parágrafos e imagens.</p>
+            </li>
+            <li>
+                <h3>CSS</h3>
+                <p>O CSS foi fundamental para a estilização, definindo a aparência, as cores, as fontes e a animação dos elementos, como o fade-in do slide.</p>
+            </li>
+            <li>
+                <h3>JavaScript</h3>
+                <p>Para o desenvolvimento do site, utilizamos a linguagem JavaScript em conjunto com o CSS e o HTML para criar uma interação intuitiva com os elementos do site.</p>
+            </li>
+        </ul>
+        <div class="button-container">
+            <a href="design.html" class="nav-button">← Anterior</a>
+            <a href="conclusion.html" class="nav-button">Próximo →</a>
+        </div>
+    </div>
+    
+
+<a href="#" class="scroll-down-button" onclick="scrollToBottom()">↓</a>
+
+</body>
+
+<script>
+    function scrollToBottom() {
+        window.scrollTo({
+            top: document.body.scrollHeight,
+            behavior: 'smooth'
+        });
+    }
+</script>
+
+</html>
